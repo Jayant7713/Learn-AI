@@ -84,6 +84,6 @@ This project is under active development and documentation refinement.
 
 ## 👤 Author
 
-<b>Manan Gupta</b> <br>
+<b>Jayant Sharma</b> <br>
 Computer Science Student <br>
 Project: LearnAI – Intelligent Quiz & Tutoring Platform 
